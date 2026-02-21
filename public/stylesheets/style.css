@@ -1,0 +1,61 @@
+body {
+  /*padding: 50px;*/
+  font: 15px Garamond, serif;
+}
+h2, h1 {
+  color: #009cff;
+}
+
+a {
+  color: #00B7FF;
+}
+
+.form-group {
+  padding-right: 680px;
+}
+
+.navbar-inverse .navbar-nav > .active > a,
+.navbar-inverse .navbar-nav > .active > a:hover,
+.navbar-inverse .navbar-nav > .active > a:focus {
+    background-color: #00B7FF;
+}
+
+.navbar-inverse .navbar-nav > li > a:hover,
+.navbar-inverse .navbar-nav > li > a:focus {
+  color: #00B7FF;
+  text-decoration: none;
+}
+
+.btn, .btn:hover {
+  background-color: #0094ff;
+}
+
+.navbar-inverse .navbar-nav > li > a {
+  color: #FFFFF7;
+  text-decoration: none;
+}
+
+.navbar-inverse .navbar-brand {
+  color: #FFFFF7;
+  text-decoration: none ;
+}
+
+ul.success li {
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  color: #0fbf21;
+  background-color: #113c00;
+  border-color: #1a3800;
+  list-style: none;
+}
+
+ul.error li {
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  color: #c30052;
+  background-color: #66001f;
+  border-color: #470015;
+  list-style: none;
+}
